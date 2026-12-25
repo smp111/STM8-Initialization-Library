@@ -1,0 +1,1 @@
+STM8 Microcontroller Initialization Library – A collection of C source (.c) and header (.h) files providing basic initialization and configuration routines for STM8 microcontrollers. Designed to simplify hardware setup and serve as a starting point for embedded firmware development.
